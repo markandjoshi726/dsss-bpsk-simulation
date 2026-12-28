@@ -2,6 +2,8 @@
 
 **Harsh B. Modi and Markand V. Joshi** · Electronics and Communication Engineering, Nirma University
 
+[Project report (PDF, 6 pages)](docs/DSSS-BPSK-report.pdf) · [MATLAB and Simulink files](original) · [BER results](results/ber.csv)
+
 This project follows a binary message through spreading, binary phase-shift keying (BPSK) and coherent recovery. The [coursework](original) includes five MATLAB scripts and a Simulink model. A separate [reference experiment](reference) checks the bit error rate (BER) in additive white Gaussian noise.
 
 ![Eight data bits, the spreading code, spread data, BPSK waveform and recovered bits](results/waveforms.png)
